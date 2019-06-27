@@ -28,7 +28,7 @@
                   id: 2,
                   title: "AppAcademyNotes",
                   userIds: [1, 2],
-                  noteIds: [3]
+                  noteId: [3]
               },
               3: {
                   id: 3
