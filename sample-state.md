@@ -87,11 +87,6 @@
                   content: "schema",
                   noteId: 4
               },
-              3: {
-                  id: 3,
-                  content: "schema",
-                  noteId: 4
-              },
               4: {
                   id: 4,
                   content: "milk",
