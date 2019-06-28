@@ -7,14 +7,14 @@
                   username: “green_elephant”,
                   email: “green_elephant@example.com”,
                   notebookIds: [1, 2],
-                  noteIds: [1, 2]
+                  noteIds: [1, 2, 3]
               },
               2: {
                   id: 2,
                   username: “blue_elephant”,
                   email: “blue_elephant@example.com”,
                   notebookIds: [2, 3],
-                  noteIds: [3, 4]
+                  noteIds: [2, 3, 4]
               }
           },
           notebooks: {
@@ -43,7 +43,7 @@
                   title: "To Do List",
                   body: "Finish sample state",
                   notebookId: 1,
-                  userId: 1,
+                  userIds: [1],
                   tagIds: [1]
               },
               2: {
@@ -51,7 +51,7 @@
                   title: "Shopping List",
                   body: "Milk, eggs, cereal",
                   notebookId: 1,
-                  userId: 1,
+                  userIds: [1, 2],
                   tagIds: [4]
               },
               3: {
@@ -59,7 +59,7 @@
                   title: "What is this Ruby?",
                   body: "A programming language",
                   notebookId: 2,
-                  userId: 2,
+                  userIds: [1, 2],
                   tagIds: [2, 5]
               },
               4: {
@@ -67,7 +67,7 @@
                   title: "How to Begin,
                   body: "Plan out the schema",
                   notebookId: 3,
-                  userId: 2,
+                  userIds: [2],
                   tagIds: [3]
               }
           },
