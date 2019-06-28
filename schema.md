@@ -13,8 +13,9 @@
 * index on email, unique: true
 * index on session_token, unique: true
 * :user has_many :notebooks
-* :user has_many :collaborative_notebooks through: :collaborators source: :notebooks
 * :user has_many :notes through: :notebooks source: :notes 
+* :user has_many :shared_notebooks through: :collaborations source: :notebooks
+* :user has_many :shared_notes through: :collaborations source: :notes
 
 ## notebooks
 | column name     | datatype | details               
@@ -28,8 +29,8 @@
 * index on title, unique: true
 * index on user_id
 * user_id references users
-* :notebook has_many :notes 
-* :notebook belongs_to :author 
+* :notebook has_many
+* :notebook belongs_to :user  
 * :notebook has_many :collaborators through: :collaborators source :users
 
 ## notes
@@ -47,6 +48,7 @@
 * notebook_id references notebook
 * :note belongs_to :notebook 
 * :note has_many :tags
+* :note has_many :collaborators through: :collaborators source :users
 
 ## tags
 | column name     | datatype | details               
@@ -68,9 +70,11 @@
 | id              | integer  | not null, primary key          |
 | user_id         | integer  | not null, indexed, foreign key |
 | notebook_id     | integer  | not null, indexed, foreign key |
+| note_id         | integer  | not null, indexed, foreign key |
 | created_at      | datetime | not null                       |
 | updated_at      | datetime | not null  
          
 * user_id references users
 * notebook_id references notebooks
-* index on [:user_id, :notebook_id], unique: true
+* note_id references notes
+* index on [:user_id, :notebook_id, :note_id], unique: true
