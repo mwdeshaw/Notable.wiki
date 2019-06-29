@@ -13,6 +13,7 @@
 ## notebooks
 * GET /api/notebooks - return all notebooks
 * GET /api/notebooks/:id - return notebook by id
+* GET /api/notebook/:id/notes - return all notes for a notebook
 * POST /api/notebooks - create new notebook
 * PATCH /api/notebooks/:id - edit notebook (title)
 * POST /api/notebooks/:id - delete notebook
@@ -20,7 +21,6 @@
 ## notes
 * GET /api/notes - return all notes
 * GET /api/notes/:id - returns note by id
-* GET /api/notebook/:id/notes - return all notes for a notebook
 * POST /api/notes - create new note
 * PATCH /api/notes/:id - edit note
 * DELETE /api/notes/:id - delete note
