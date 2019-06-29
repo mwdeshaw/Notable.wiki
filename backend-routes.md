@@ -22,11 +22,11 @@
 * GET /api/notes - return all notes
 * GET /api/notes/:id - returns note by id
 * GET /api/notes/:id/tags - return all tags for a note
+* POST /api//notes/:id/tags - create new tag
 * POST /api/notes - create new note
 * PATCH /api/notes/:id - edit note
 * DELETE /api/notes/:id - delete note
 
 ## tags
 * GET /api/tags/:id - returns tag by id
-* POST /api/tags - create new tag
 * POST /api/tags/:id - delete tag
