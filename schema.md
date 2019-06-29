@@ -26,6 +26,7 @@
 * index on title, unique: true
 * index on author_id
 * author_id references author
+* collaborator_ids stored in an array
 
 ## notes
 | column name     | datatype | details               
