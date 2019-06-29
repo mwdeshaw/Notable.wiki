@@ -26,7 +26,8 @@
 * POST /api/notes - create new note
 * PATCH /api/notes/:id - edit note
 * DELETE /api/notes/:id - delete note
+* POST /api/notes/:id/tags/:id - delete tag from post
 
 ## tags
 * GET /api/tags/:id - returns tag by id
-* POST /api/tags/:id - delete tag
+* DELETE /api/tags/:id - delete tag
