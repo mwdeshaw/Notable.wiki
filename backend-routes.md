@@ -16,7 +16,7 @@
 * GET /api/notebooks/:notebook_id/notes - return all notes for a notebook
 * POST /api/notebooks - create new notebook
 * PATCH /api/notebooks/:notebook_id - edit notebook (title)
-* POST /api/notebooks/:notebook_id - delete notebook
+* DELETE /api/notebooks/:notebook_id - delete notebook
 
 ## notes
 * GET /api/notes - return all notes
