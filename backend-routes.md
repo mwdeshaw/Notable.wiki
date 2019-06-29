@@ -29,5 +29,5 @@
 * POST /api/notes/:note_id/tags/:tag_id - delete tag from post
 
 ## tags
-* GET /api/tags/tag_id- returns tag by id
-* DELETE /api/tags/tag_id- delete tag
+* GET /api/tags/tag_id - returns tag by id
+* DELETE /api/tags/tag_id - delete tag
