@@ -8,7 +8,7 @@
 
 ## session
 * POST /api/session - log user in
-* DELETE/api/session - log user out
+* DELETE /api/session - log user out
 
 ## notebooks
 * GET /api/notebooks - return all notebooks
