@@ -10,19 +10,19 @@
 * POST /api/session - log user in
 * DELETE/api/session - log user out
 
-## notes
-* GET /api/notes/:id - returns a note by id
-* GET /api/notes - return all note
-* POST /api/notes - create new note
-* PATCH /api/notes/:id - edit note
-* DELETE /api/notes/:id - delete note
-
 ## notebooks
 * GET /api/notebooks - return all notebooks
 * GET /api/notebooks/:id - return notebook by id
 * POST /api/notebooks - create new notebook
 * PATCH /api/notebooks/:id - edit notebook (title)
 * POST /api/notebooks/:id - delete notebook
+
+## notes
+* GET /api/notes/:id - returns a note by id
+* GET /api/notes - return all note
+* POST /api/notes - create new note
+* PATCH /api/notes/:id - edit note
+* DELETE /api/notes/:id - delete note
 
 ## tags
 * GET /api/tags/:id - returns tag by id
