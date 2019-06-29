@@ -20,13 +20,13 @@
 
 ## notes
 * GET /api/notes - return all notes
-* GET /api/notes/:id - returns note by id
-* GET /api/notes/:id/tags - return all tags for a note
-* POST /api//notes/:id/tags - create new tag
+* GET /api/notes/:noteid - returns note by id
+* GET /api/notes/:noteid/tags - return all tags for a note
+* POST /api//notes/:noteid/tags - create new tag
 * POST /api/notes - create new note
-* PATCH /api/notes/:id - edit note
-* DELETE /api/notes/:id - delete note
-* POST /api/notes/:id/tags/:id - delete tag from post
+* PATCH /api/notes/:noteid - edit note
+* DELETE /api/notes/:noteid - delete note
+* POST /api/notes/:noteid/tags/:tagid - delete tag from post
 
 ## tags
 * GET /api/tags/:id - returns tag by id
