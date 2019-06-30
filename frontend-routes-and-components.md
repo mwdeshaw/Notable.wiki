@@ -1,6 +1,5 @@
 # Frontend Routes and Components
 
-````
 * Root
   * App
     * NavBar (on the left of the screen)
