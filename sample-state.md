@@ -4,12 +4,10 @@
           users: {
               1: {
                   id: 1,
-                  username: “green_elephant”,
                   email: “green_elephant@example.com”,
               },
               2: {
                   id: 2,
-                  username: “blue_elephant”,
                   email: “blue_elephant@example.com”,
               }
           },
