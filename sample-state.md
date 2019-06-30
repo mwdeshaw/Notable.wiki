@@ -74,27 +74,27 @@
               1: {
                   id: 1,
                   name: "state",
-                  noteId: 1
+                  noteIds: [1]
               },
               2: {
                   id: 2,
                   name: "ruby",
-                  noteId: 3
+                  noteIds: [3, 4]
               },
               3: {
                   id: 3,
                   name: "schema",
-                  noteId: 4
+                  noteIds: [4]
               },
               4: {
                   id: 4,
                   name: "milk",
-                  noteId: 2
+                  noteIds: [2]
               },
               5: {
                   id: 5,
                   name: "rails",
-                  noteId: 3
+                  noteIds: [3, 4]
               },
           },
           errors: {
