@@ -7,25 +7,37 @@
 
 These routes, defined in App, will render components in main components
 
-* /Home 
-  * App homepage
+* /
+  * Home
 * /login
   * SessionForm
 * /signup
   * SessionForm
+* /notes
+  * NoteIndex
+    * NoteIndexItem 
+* /notes/:noteId
+  * NoteShow
+* /notes/new
+  * NoteForm
+  */notes/:noteId/tags
+    * TagForm
+* /notes/:noteId/Edit
+  * NoteForm
+  */notes/:noteId/tags
+    * TagForm
+* /notebooks
+  * NotebookIndex
+    * NotebookIndexItem
+* /notebooks/notebookId
+  * NotebookShow
+* /notebooks/new
+  * NotebookForm
+* /notebooks/:notebookId/edit
+  * NotebookForm
 
-Splash
-/login
-SessionForm
-/signup
-SessionForm
-/feed
-ChirpIndex
-ChirpIndexItem
-/users/:userId
-ProfileComponent
-ChirpIndex
-ChirpIndexItem
+
+
 /chirps/new
 ChirpForm
 /chirps/:chirpId
