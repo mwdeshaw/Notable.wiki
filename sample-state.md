@@ -6,15 +6,11 @@
                   id: 1,
                   username: “green_elephant”,
                   email: “green_elephant@example.com”,
-                  notebookIds: [1, 2],
-                  noteIds: [1, 2, 3]
               },
               2: {
                   id: 2,
                   username: “blue_elephant”,
                   email: “blue_elephant@example.com”,
-                  notebookIds: [2, 3],
-                  noteIds: [2, 3, 4]
               }
           },
           notebooks: {
