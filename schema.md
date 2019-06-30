@@ -29,18 +29,20 @@
 * collaborator_ids stored in an array
 
 ## notes
-| column name     | datatype | details               
-|-----------------|----------|--------------------------------|
-| id              | integer  | not null, primary key          |
-| title           | string   | not null, indexed              |
-| body            | text     |                                |
-| notebook_id     | integer  | not null, indexed, foreign key |
-| created_at      | datetime | not null                       |
-| updated_at      | datetime | not null                       |
+| column name        | datatype | details               
+|--------------------|----------|--------------------------------|
+| id                 | integer  | not null, primary key          |
+| title              | string   | not null, indexed              |
+| body               | text     |                                |
+| notebook_id        | integer  | not null, indexed, foreign key |
+| last_updated_by_id | integer  | not null, indexed, foreign key |
+| created_at         | datetime | not null                       |
+| updated_at         | datetime | not null                       |
 
 * index on title
 * index on notebook_id
 * notebook_id references notebook
+* lastUpdatedById references user
 
 ## tags
 | column name     | datatype | details               
