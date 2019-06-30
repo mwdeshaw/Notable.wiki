@@ -8,11 +8,11 @@
 These routes, defined in App, will render components in main components
 
 * /Home 
-* * App homepage
+  * App homepage
 * /login
-SessionForm
-/signup
-SessionForm
+  * SessionForm
+* /signup
+  * SessionForm
 
 Splash
 /login
