@@ -1,6 +1,6 @@
 # MVP List
 
-Notable, an Evernote clone, is a note-taking application that allows users to create private and collaborative notebooks, which can be populated with notes.
+Notable, an Evernote clone, is a note-taking application that allows users to create private and collaborative notebooks and fill them with notes. With Notable, you will never miss a point! 
 
 
 ## 1. Hosting on Heroku (04/03/2019, 1 day)
