@@ -17,19 +17,22 @@
               1: {
                   id: 1,
                   title: "MyNotebook",
-                  userIds: [1],
+                  authorId: 1,
+                  collaboratorIds: [1],
                   noteIds: [1, 2]
               },
               2: {
                   id: 2,
                   title: "AppAcademyNotes",
-                  userIds: [1, 2],
+                  authorId: 1,
+                  collaboratorIds: [1, 2],
                   noteIds: [3]
               },
               3: {
                   id: 3
                   title: "HowToFullStack",
-                  userIds: [2],
+                  authorId: 2,
+                  collaboratorIds: [2],
                   noteIds: [4]
               }
           },
@@ -39,7 +42,7 @@
                   title: "To Do List",
                   body: "Finish sample state",
                   notebookId: 1,
-                  userIds: [1],
+                  lastUpdatedBy: 1,
                   tagIds: [1]
               },
               2: {
@@ -47,7 +50,7 @@
                   title: "Shopping List",
                   body: "Milk, eggs, cereal",
                   notebookId: 1,
-                  userIds: [1, 2],
+                  lastUpdatedBy: 2,
                   tagIds: [4]
               },
               3: {
@@ -55,7 +58,7 @@
                   title: "What is this Ruby?",
                   body: "A programming language",
                   notebookId: 2,
-                  userIds: [1, 2],
+                  lastUpdatedBy: 1,
                   tagIds: [2, 5]
               },
               4: {
@@ -63,7 +66,7 @@
                   title: "How to Begin,
                   body: "Plan out the schema",
                   notebookId: 3,
-                  userIds: [2],
+                  lastUpdatedBy: 2,
                   tagIds: [3]
               }
           },
