@@ -73,27 +73,27 @@
           tags: {
               1: {
                   id: 1,
-                  content: "state",
+                  name: "state",
                   noteId: 1
               },
               2: {
                   id: 2,
-                  content: "ruby",
+                  name: "ruby",
                   noteId: 3
               },
               3: {
                   id: 3,
-                  content: "schema",
+                  name: "schema",
                   noteId: 4
               },
               4: {
                   id: 4,
-                  content: "milk",
+                  name: "milk",
                   noteId: 2
               },
               5: {
                   id: 5,
-                  content: "rails",
+                  name: "rails",
                   noteId: 3
               },
           },
