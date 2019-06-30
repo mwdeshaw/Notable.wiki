@@ -16,7 +16,7 @@ These routes, defined in App, will render components in main components
 * /notebooks
   * NotebookIndex
     * NotebookIndexItem
-* /notebooks/notebookId
+* /notebooks/:notebookId
   * NotebookShow
 * /notebooks/new
   * NotebookForm
