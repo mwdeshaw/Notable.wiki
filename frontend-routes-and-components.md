@@ -1,9 +1,9 @@
 # Frontend Routes and Components
 
 * Root
-* * App
-* * * NavBar (on the left of the screen)
-* * * Main components
+  * App
+    * NavBar (on the left of the screen)
+    * Main components
 
 These routes, defined in App, will render components in main components
 
