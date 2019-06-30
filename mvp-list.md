@@ -20,7 +20,7 @@ Notable, an Evernote clone, is a note-taking application that allows users to cr
 * Logged in users can delete notes
 
 ## 5. Rich Text Editing (04/09/2019, 1 day)
-* Create rich text editor for notes
+* Create a rich text editor for notes
 
 ## 6. Tags (04/10/2019, 1 day)
 * Logged in users can create tags for notes
