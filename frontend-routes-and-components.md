@@ -29,7 +29,8 @@ These routes, defined in App, will render components in main components
   * NoteShow
 * /notes/new
   * NoteForm
+  * TagForm
 * /notes/:noteId/edit
-  * NoteForm
-* /tags/:tagId
-    * TagForm
+  * TagForm
+* /tags/
+    * TagSearch
