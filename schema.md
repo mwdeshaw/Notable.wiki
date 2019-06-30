@@ -48,7 +48,7 @@
 | column name     | datatype | details               
 |-----------------|----------|------------------------------------|
 | id              | integer  | not null, primary key              |
-| content         | string   | not null, indexed, unique          |
+| name            | string   | not null, indexed, unique          |
 | note_ids        | integer  | not null, array: true, default: [] |
 | created_at      | datetime | not null                           |
 | updated_at      | datetime | not null                           |
