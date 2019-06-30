@@ -13,6 +13,15 @@ These routes, defined in App, will render components in main components
   * SessionForm
 * /signup
   * SessionForm
+* /notebooks
+  * NotebookIndex
+    * NotebookIndexItem
+* /notebooks/notebookId
+  * NotebookShow
+* /notebooks/new
+  * NotebookForm
+* /notebooks/:notebookId/edit
+  * NotebookForm
 * /notes
   * NoteIndex
     * NoteIndexItem 
@@ -26,21 +35,3 @@ These routes, defined in App, will render components in main components
   * NoteForm
   */notes/:noteId/tags
     * TagForm
-* /notebooks
-  * NotebookIndex
-    * NotebookIndexItem
-* /notebooks/notebookId
-  * NotebookShow
-* /notebooks/new
-  * NotebookForm
-* /notebooks/:notebookId/edit
-  * NotebookForm
-
-
-
-/chirps/new
-ChirpForm
-/chirps/:chirpId
-ChirpShow
-/chirps/:chirpId/edit
-ChirpForm
