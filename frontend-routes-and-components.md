@@ -1,15 +1,19 @@
 # Frontend Routes and Components
-* * Root
- * Root
 
+* Root
+* * App
+* * * NavBar (on the left of the screen)
+* * * Main components
 
-App
-NavBar
-(main component goes here)
-Footer
-The following routes, defined in App, will render components between NavBar and Footer.
+These routes, defined in App, will render components in main components
 
-/
+* /Home 
+* * App homepage
+* /login
+SessionForm
+/signup
+SessionForm
+
 Splash
 /login
 SessionForm
