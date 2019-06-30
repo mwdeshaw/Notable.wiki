@@ -22,7 +22,7 @@ These routes, defined in App, will render components in main components
   * NoteForm
   */notes/:noteId/tags
     * TagForm
-* /notes/:noteId/Edit
+* /notes/:noteId/edit
   * NoteForm
   */notes/:noteId/tags
     * TagForm
