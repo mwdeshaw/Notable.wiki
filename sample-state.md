@@ -42,7 +42,7 @@
                   title: "To Do List",
                   body: "Finish sample state",
                   notebookId: 1,
-                  lastUpdatedBy: 1,
+                  lastUpdatedById: 1,
                   tagIds: [1]
               },
               2: {
@@ -50,7 +50,7 @@
                   title: "Shopping List",
                   body: "Milk, eggs, cereal",
                   notebookId: 1,
-                  lastUpdatedBy: 2,
+                  lastUpdatedById: 2,
                   tagIds: [4]
               },
               3: {
@@ -58,7 +58,7 @@
                   title: "What is this Ruby?",
                   body: "A programming language",
                   notebookId: 2,
-                  lastUpdatedBy: 1,
+                  lastUpdatedById: 1,
                   tagIds: [2, 5]
               },
               4: {
@@ -66,7 +66,7 @@
                   title: "How to Begin,
                   body: "Plan out the schema",
                   notebookId: 3,
-                  lastUpdatedBy: 2,
+                  lastUpdatedById: 2,
                   tagIds: [3]
               }
           },
