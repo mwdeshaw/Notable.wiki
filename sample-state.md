@@ -100,7 +100,6 @@
           errors: {
                   login: ["Invalid email and/or password"],
                   notebookTitle: ["Notebook name is already in use"],
-                  notFound: ["Search matches no notes"],
                   },
          session: { currentUserId: 1 }
      }
