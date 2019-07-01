@@ -54,4 +54,4 @@
 | updated_at      | datetime | not null                           |
 
 * index on content
-* note_ids references notes, and will be stored in an array foe easy searching
+* note_ids references notes, and will be stored in an array for easy searching
