@@ -1,8 +1,8 @@
 Welcome to the notable wiki!
 
-[Live Demo](none-yet) (none yet)
-
 # Notable Design Documents
+
+[Notable Live](none-yet) (tbd)
 
 * [Schema](https://github.com/mwdeshaw/Fullstack-Project/wiki/schema)
 * [Sample State](https://github.com/mwdeshaw/Fullstack-Project/wiki/sample-state)
