@@ -1,37 +1,37 @@
 # Frontend Routes and Components
 
-* Root
-  * App
-    * NavBar (on the left of the screen)
-    * Main components
+* ```Root```
+  * ```App```
+    * ```NavBar``` (on the left of the screen)
+    * ```Main components```
 
 These routes, defined in App, will render components in main components
 
 * ```/ ```
-  * Home
+  * ```Home```
 * ```/login```
-  * SessionForm
+  * ```SessionForm```
 * ```/signup```
-  * SessionForm
+  * ```SessionForm```
 * ```/notebooks```
-  * NotebookIndex
-    * NotebookIndexItem
+  * ```NotebookIndex```
+    * ```NotebookIndexItem```
 * ```/notebooks/:notebookId```
-  * NotebookShow
+  * ```NotebookShow```
 * ```/notebooks/new```
-  * NotebookForm
+  * ```NotebookForm```
 * ```/notebooks/:notebookId/edit```
-  * NotebookForm
+  * ```NotebookForm```
 * ```/notes```
-  * NoteIndex
-    * NoteIndexItem 
+  * ```NoteIndex```
+    * ```NoteIndexItem```
 * ```/notes/:noteId```
-  * NoteShow
+  * ```NoteShow```
 * ```/notes/new```
-  * NoteForm
-  * TagForm
+  * ```NoteForm```
+  * ```TagForm```
 * ```/notes/:noteId/edit```
-  * NoteForm
-  * TagForm
+  * ```NoteForm```
+  * ```TagForm```
 * ```/tags```
-    * TagSearch
+    * ```TagSearch```
