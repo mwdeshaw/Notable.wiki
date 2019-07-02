@@ -7,7 +7,7 @@
 
 These routes, defined in App, will render components in main components
 
-* /
+* ```/
   * Home
 * /login
   * SessionForm
