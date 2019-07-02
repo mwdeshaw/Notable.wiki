@@ -10,9 +10,9 @@ These routes, defined in ```App```, will render components in ```main components
 * ```/ ```
   * ```Home```
 * ```/login```
-  * ```SessionForm```
+  * ```LoginForm```
 * ```/signup```
-  * ```SessionForm```
+  * ```SignupForm```
 * ```/notebooks```
   * ```NotebookIndex```
     * ```NotebookIndexItem```
