@@ -5,7 +5,7 @@
     * ```NavBar``` (on the left of the screen)
     * ```Main components```
 
-These routes, defined in App, will render components in main components
+These routes, defined in ```App```, will render components in ```main components```
 
 * ```/ ```
   * ```Home```
