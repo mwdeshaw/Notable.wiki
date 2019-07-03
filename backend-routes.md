@@ -21,7 +21,6 @@
 ## ```notes```
 * ```GET /api/notes``` - return all notes
 * ```GET /api/notes/:note_id``` - returns note by id
-* ```GET /api/notes/:note_id/tags``` - return all tags for a note
 * ```POST /api//notes/:note_id/tags``` - create new tag
 * ```POST /api/notes``` - create new note
 * ```PATCH /api/notes/:note_id``` - edit note
