@@ -17,16 +17,14 @@
 | column name      | datatype | details               
 |------------------|----------|--------------------------------|
 | id               | integer  | not null, primary key          |
-| title            | string   | not null, indexed, unique      |
-| author_id        | integer  | not null, indexed, foreign key |
-| collaborator_ids | integer  | array: true, default: []       |
+| title            | string   | not null                       |
+| author_id        | integer  | not null, foreign key          |
 | created_at       | datetime | not null                       |
 | updated_at       | datetime | not null                       |
 
-* index on title, unique: true
-* index on author_id
 * author_id references author
-* collaborator_ids stored in an array
+* index on ["author_id", "title"], unique: true
+
 
 ## notes
 | column name        | datatype | details               
@@ -44,14 +42,34 @@
 * notebook_id references notebook
 * author_id references user
 
+## collaborators
+| column name     | datatype | details               
+|-----------------|----------|------------------------------------|
+| id              | integer  | not null, primary key              |
+| notebook_id     | integer  | not null, foreign key, indexed     |
+| user_id         | integer  | not null, foreign key, indexed     |
+| created_at      | datetime | not null                           |
+| updated_at      | datetime | not null                           |
+
+* index on notebook_id and user_id, which reference notebooks and users respectively
+
 ## tags
 | column name     | datatype | details               
 |-----------------|----------|------------------------------------|
 | id              | integer  | not null, primary key              |
 | name            | string   | not null, indexed, unique          |
-| note_ids        | integer  | not null, array: true, default: [] |
 | created_at      | datetime | not null                           |
 | updated_at      | datetime | not null                           |
 
-* index on content
-* note_ids references notes, and will be stored in an array for easy searching
+* index on name
+
+## tagged_notes
+| column name     | datatype | details               
+|-----------------|----------|------------------------------------|
+| id              | integer  | not null, primary key              |
+| tag_id          | integer  | not null, indexed, foreign key     |
+| note_id         | integer  | not null, indexed, foreign key     |
+| created_at      | datetime | not null                           |
+| updated_at      | datetime | not null                           |
+
+* indexes on tag_id and note_id, which refer to tags and notes respectively
