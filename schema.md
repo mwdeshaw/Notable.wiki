@@ -51,7 +51,7 @@
 | created_at      | datetime | not null                           |
 | updated_at      | datetime | not null                           |
 
-* index on notebook_id and user_id, which reference notebooks and users respectively
+* indexes on notebook_id and user_id, which reference notebooks and users respectively
 
 ## tags
 | column name     | datatype | details               
